@@ -1,0 +1,15 @@
+{
+  "sections": [
+    { "id": "summary",        "label": "Overview" },
+    { "id": "meals-workouts", "label": "Meal Plan" },
+    { "id": "sleep",          "label": "Sleep" },
+    { "id": "body-goals",     "label": "Body Goals" },
+    { "id": "calendar",       "label": "Calendar" },
+    { "id": "news",           "label": "In the News" },
+    { "id": "interests",      "label": "Interests" },
+    { "id": "cooking",        "label": "Recipe Rotation" },
+    { "id": "goals",          "label": "Yearly Goals" },
+    { "id": "connectors",     "label": "Connectors" }
+  ],
+  "home_address": "YOUR HOME ADDRESS"
+}

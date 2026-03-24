@@ -1,0 +1,32 @@
+{
+  "_description": "Global user preferences template. Copy this file to preferences.json and fill in your values. Claude will ask these questions on first setup.",
+  "_setup_questions": [
+    "What is your first name?",
+    "How old are you?",
+    "What is your biological sex? (male/female/other)",
+    "What is your date of birth? (YYYY-MM-DD)",
+    "What is your height in cm?",
+    "What city do you live in? Include state/country.",
+    "What are the approximate GPS coordinates of your home? (lat, lng — can use Google Maps)",
+    "What IANA timezone are you in? (e.g. America/Denver, Europe/Berlin)",
+    "Do you take daily medication that needs a reminder? (true/false)",
+    "If yes, what tone or phrase should the reminder use? (optional — Claude will invent one if blank)"
+  ],
+  "user": {
+    "name": "YOUR_NAME",
+    "age": null,
+    "sex": null,
+    "dob": "YYYY-MM-DD",
+    "height_cm": null
+  },
+  "home": {
+    "display": "City, State",
+    "lat": null,
+    "lng": null,
+    "timezone": "America/Denver"
+  },
+  "health": {
+    "medication_reminder": false,
+    "medication_note": null
+  }
+}

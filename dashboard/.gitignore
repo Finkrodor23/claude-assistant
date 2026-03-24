@@ -1,0 +1,61 @@
+# ─── Private preferences (never commit) ─────────────────────────────────────
+preferences.json
+*/preferences.json
+*/data/preferences.json
+
+# ─── Personal data files ─────────────────────────────────────────────────────
+# Body goals
+body-goals/data/weight-log.json
+body-goals/data/fitbit-calories.json
+body-goals/data/fitbit-heart-rate.json
+body-goals/data/photos.json
+body-goals/data/photos/
+body-goals/data/config.json
+body-goals/data/phases.json
+
+# Sleep
+sleep/data/last_night.json
+sleep/data/history.csv
+
+# Meals
+meals-workouts/data/today.json
+meals-workouts/data/dinner-history.json
+
+# Calendar
+calendar/data/events.json
+
+# Interests
+interests/interests.csv
+interests/data/updates.json
+
+# News
+news/data/updates.json
+news/data/shown-ids.json
+
+# Cooking
+cooking/data/shown-titles.json
+cooking/data/recipes.json
+
+# Goals
+goals/data/goals.json
+goals/data/review.json
+
+# Location
+location/data/conditions.json
+
+# Summary / Overview
+summary/data/overview.json
+
+# Inbox / response
+data/inbox.jsonl
+data/response.json
+data/last_updated.json
+
+# Sleep pending
+# (localStorage — no file)
+
+# ─── Runtime / OS ─────────────────────────────────────────────────────────────
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

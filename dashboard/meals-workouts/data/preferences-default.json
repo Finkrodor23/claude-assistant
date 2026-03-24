@@ -1,0 +1,56 @@
+{
+  "_description": "Meal plan preferences template. Copy to preferences.json and fill in your values.",
+  "_setup_questions": [
+    "What are your daily protein targets? (min and max in grams)",
+    "What is your maximum daily calorie deficit?",
+    "What is your absolute minimum calorie intake (safety floor)?",
+    "Target carbs on workout days (grams)?",
+    "Target carbs on rest days (grams)?",
+    "What is your current phase? (cutting / maintenance / bulking)",
+    "What are your typical workout days? (e.g. Mon/Wed/Fri)",
+    "Is there a day with a fixed office lunch? If so, which day and how many calories?",
+    "What is your dinner budget in USD?",
+    "Which delivery platform do you use? (Uber Eats / DoorDash / etc.)",
+    "What city are you ordering dinner in?",
+    "What protein snacks are available to you at the office? (brand, calories, protein)"
+  ],
+  "nutrition": {
+    "protein_target_g_min": null,
+    "protein_target_g_max": null,
+    "max_deficit_kcal": null,
+    "min_intake_kcal": 1600,
+    "carbs_workout_g": null,
+    "carbs_rest_g": null,
+    "phase": "cutting"
+  },
+  "tdee_fallback": {
+    "workout_day": null,
+    "rest_day": null
+  },
+  "schedule": {
+    "workout_days_heuristic": ["Monday", "Wednesday", "Friday"],
+    "wednesday_catered_lunch_kcal": null
+  },
+  "dinner": {
+    "budget_usd": null,
+    "platform": "Uber Eats",
+    "city": "YOUR_CITY"
+  },
+  "office_snacks": {
+    "protein_shake": {
+      "brand": null,
+      "calories": null,
+      "protein_g": null,
+      "note": null
+    },
+    "protein_bar": {
+      "style": null,
+      "calories": null,
+      "protein_g": null
+    },
+    "nuts_30g_kcal": 175,
+    "apple_kcal": 80,
+    "banana_kcal": 90,
+    "berries_cup_kcal": 50
+  }
+}

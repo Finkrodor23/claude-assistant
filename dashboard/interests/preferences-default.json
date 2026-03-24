@@ -1,0 +1,15 @@
+{
+  "_description": "Interests preferences template. Copy to preferences.json and fill in your values. Also create interests.csv with your topics (see interests.csv.example).",
+  "_setup_questions": [
+    "Do you want local/regional news from a specific area? (city, district, or region)",
+    "If yes, what is the region name, state/province, and country?",
+    "What search query would find local news for that region?"
+  ],
+  "local_news_region": {
+    "display": "Your Region Name",
+    "districts": [],
+    "state": "State/Province",
+    "country": "Country",
+    "search_query": "your region news today"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "_description": "Cooking preferences template. Copy to preferences.json and fill in your values.",
+  "_setup_questions": [
+    "Are there any cooking creators or styles you particularly enjoy? (e.g. Kenji Lopez-Alt, Ottolenghi, Binging with Babish)",
+    "What is your current dietary phase? (cutting / maintenance / bulking / other)",
+    "What is your daily calorie target range? (min–max kcal)",
+    "What is your daily protein target? (grams)",
+    "How often do you work out per week?",
+    "Any cooking notes or constraints? (e.g. one recipe should be meal-prep friendly)"
+  ],
+  "creator_styles": [],
+  "dietary_profile": {
+    "phase": "maintenance",
+    "calorie_range_kcal": [null, null],
+    "protein_target_g_per_day": [null, null],
+    "workout_frequency": null,
+    "notes": null
+  }
+}

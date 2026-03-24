@@ -1,0 +1,18 @@
+[project]
+name = "mcp-location"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+    "mcp[cli]>=1.0.0",
+    "requests>=2.31.0",
+]
+
+[project.scripts]
+mcp-location = "server:mcp"
+
+[tool.hatch.build.targets.wheel]
+include = ["server.py"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"

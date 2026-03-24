@@ -1,0 +1,19 @@
+{
+  "_description": "Body goals preferences template. Copy to preferences.json and fill in your values.",
+  "_setup_questions": [
+    "What is your current weight in kg?",
+    "What is your height in cm?",
+    "What is your biological sex? (m/f)",
+    "What is your date of birth? (YYYY-MM-DD) — used for BMI and age calculations",
+    "What is your current goal phase? (cutting / maintenance / bulking)",
+    "What is your target weight in kg?",
+    "When did you start your current phase? (YYYY-MM-DD)"
+  ],
+  "currentWeightKg": null,
+  "heightCm": null,
+  "sex": null,
+  "dob": "YYYY-MM-DD",
+  "goal_phase": "cutting",
+  "target_weight_kg": null,
+  "cut_start_date": "YYYY-MM-DD"
+}

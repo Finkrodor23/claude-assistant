@@ -1,0 +1,26 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(node:*)",
+      "Bash(python -c \":*)",
+      "mcp__claude_ai_Microsoft_365__outlook_calendar_search",
+      "Bash(npm install:*)",
+      "Bash(where:*)",
+      "Bash(xargs grep:*)",
+      "Read(//c/Users/Burian Marc/**)",
+      "Bash(claude mcp:*)",
+      "Bash(python -c \"import sys,json; d=json.load\\(sys.stdin\\); print\\(''''main:'''', d.get\\(''''main''''\\)\\); print\\(''''bin:'''', d.get\\(''''bin''''\\)\\); print\\(''''scripts:'''', list\\(d.get\\(''''scripts'''',{}\\).keys\\(\\)\\)\\)\")",
+      "Bash(pip show:*)",
+      "Bash(python -m pip show google-auth-oauthlib google-api-python-client)",
+      "Bash(python -m pip install google-api-python-client google-auth-oauthlib)",
+      "mcp__google-calendar__list_calendars",
+      "mcp__google-calendar__get_today_events",
+      "Bash(python -c \"import server; print\\(''OK''\\)\")",
+      "Bash(python -m pip install tzdata)",
+      "mcp__google-calendar__get_events_range",
+      "mcp__google-calendar__get_travel_time",
+      "mcp__google-calendar__get_airport_transfer_recommendation",
+      "Bash(python -c \"import webbrowser; webbrowser.open\\(''http://localhost:8000''\\)\")"
+    ]
+  }
+}

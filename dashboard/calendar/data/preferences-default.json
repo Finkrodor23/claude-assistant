@@ -1,0 +1,23 @@
+{
+  "_description": "Calendar preferences template. Copy to preferences.json and fill in your values.",
+  "_setup_questions": [
+    "Do you have a regular gym or PT location? If so, what is it called?",
+    "What key does it have in your locations.csv? (e.g. pt_gym)",
+    "What is your nearest major airport code? (e.g. DEN, JFK, ORD)",
+    "How long does it take to drive from home to that airport (in minutes)?",
+    "How many minutes before departure should you arrive at the airport?",
+    "Are there any people whose travel events should be classified as companion flights (no action needed)? List their names."
+  ],
+  "locations": {
+    "gym": {
+      "name": "YOUR_GYM_NAME",
+      "locations_csv_key": "pt_gym"
+    },
+    "airport": {
+      "code": "DEN",
+      "drive_minutes_from_home": null,
+      "checkin_buffer_minutes": 90
+    }
+  },
+  "companions": []
+}

@@ -1,0 +1,74 @@
+# ── MCP server config (contains personal file paths) ──────────
+.mcp.json
+
+# ── OAuth tokens & credentials ────────────────────────────────
+mcp-fitbit/token.json
+mcp-google-calendar/token.json
+mcp-google-calendar/credentials.json
+
+# ── Environment variables ──────────────────────────────────────
+.env
+mcp-fitbit/.env
+mcp-google-calendar/.env
+
+# ── Personal config (location data) ───────────────────────────
+mcp-google-calendar/locations.csv
+
+# ── Private preferences (never commit) ────────────────────────
+dashboard/preferences.json
+dashboard/*/preferences.json
+dashboard/*/data/preferences.json
+
+# ── Personal health, body & sleep data ────────────────────────
+dashboard/sleep/data/history.csv
+dashboard/sleep/data/last_night.json
+dashboard/body-goals/data/weight-log.json
+dashboard/body-goals/data/fitbit-calories.json
+dashboard/body-goals/data/fitbit-heart-rate.json
+dashboard/body-goals/data/photos.json
+dashboard/body-goals/data/photos/
+dashboard/body-goals/data/config.json
+dashboard/body-goals/data/phases.json
+
+# ── Personal goals & OKRs ─────────────────────────────────────
+dashboard/goals/data/goals.json
+dashboard/goals/data/review.json
+
+# ── Personal interests ─────────────────────────────────────────
+dashboard/interests/interests.csv
+
+# ── Generated dashboard data (populated at runtime) ───────────
+dashboard/calendar/data/events.json
+dashboard/interests/data/updates.json
+dashboard/meals-workouts/data/today.json
+dashboard/meals-workouts/data/dinner-history.json
+dashboard/cooking/data/recipes.json
+dashboard/cooking/data/shown-titles.json
+dashboard/news/data/updates.json
+dashboard/news/data/shown-ids.json
+dashboard/location/data/conditions.json
+dashboard/summary/data/overview.json
+dashboard/data/last_updated.json
+dashboard/data/inbox.jsonl
+dashboard/data/response.json
+
+# ── Briefing output ───────────────────────────────────────────
+briefing.html
+
+# ── Python ────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+
+# ── OS ────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── Claude local settings (machine-specific permissions) ──────
+.claude/settings.local.json
